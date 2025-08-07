@@ -1,0 +1,35 @@
+.clock-form {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 30px;
+  margin-top: 30px;
+}
+.clock-form__column {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.clock-form__zone-input,
+.clock-form__offset-input {
+  padding: 10px 5px;
+  border: 1px solid black;
+}
+
+.clock-form__zone-input:focus,
+.clock-form__offset-input:focus {
+  background-color: rgb(250, 229, 202);
+}
+
+.clock-form__button {
+  padding: 10px 5px;
+  border: 1px solid black;
+}
+
+.clock-form__button:hover {
+  background-color: rgb(250, 229, 202);
+  cursor: pointer;
+}
